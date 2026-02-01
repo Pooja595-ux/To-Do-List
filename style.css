@@ -1,0 +1,110 @@
+* {
+      box-sizing: border-box;
+      font-family: "Comic Sans MS", "Poppins", sans-serif;
+    }
+
+    body {
+      background: #ecb4ce;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    .card {
+      background: #f9fafb;
+      width: 420px;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+      background-image: radial-gradient(#dcdcdc 1px, transparent 1px);
+      background-size: 15px 15px;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .laptop {
+      width: 50px;
+      height: 35px;
+      border: 2px solid #333;
+      border-radius: 5px;
+      position: relative;
+    }
+
+    .laptop::after {
+      content: "";
+      position: absolute;
+      bottom: -6px;
+      left: -8px;
+      width: 66px;
+      height: 6px;
+      background: #3fbddc;
+      border-radius: 4px;
+    }
+
+    .title {
+      background: #3dd4eb;
+      padding: 6px 14px;
+      border-radius: 10px;
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    .subtitle {
+      text-align: center;
+      margin: 20px 0 10px;
+      font-weight: bold;
+    }
+
+    .input-row {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+
+    .input-row input {
+      flex: 1;
+      border: none;
+      border-bottom: 2px dashed #ff7eb3;
+      background: transparent;
+      padding: 6px;
+      outline: none;
+      font-size: 16px;
+    }
+
+    .input-row button {
+      border: 2px solid #333;
+      background: #fff;
+      padding: 6px 14px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 12px;
+      font-size: 16px;
+    }
+
+    li input[type="checkbox"] {
+      transform: scale(1.2);
+    }
+
+    li.completed span {
+      text-decoration: line-through;
+      opacity: 0.6;
+    }
+  
